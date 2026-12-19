@@ -1,0 +1,56 @@
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.claude/
+*.pem
+*.key
+.DS_Store
+
+# Environments, caches, and build output
+.venv/
+venv/
+.cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.huggingface/
+__pycache__/
+*.py[cod]
+*.log
+build/
+dist/
+node_modules/
+
+# Downloaded models, checkpoints, and partial transfers
+models/
+*.safetensors
+*.onnx
+*.gguf
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.mlmodel
+*.mlmodelc/
+*.mlpackage/
+*.part
+*.partial
+*.incomplete
+
+# Private voice inputs, local history and audio exports
+recordings/
+references/arjun/
+sample/
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.aiff
+
+# Small project assets used by the voice picker and README
+!/references/extras/kabir.wav
+!/references/extras/kavya.wav
+!/references/extras/meera.wav
+!/references/extras/rohan.wav
+!/examples/Arjun-Lunch-break.mp3
